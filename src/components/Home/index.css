@@ -1,0 +1,60 @@
+.main {
+  display: flex;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 40vw;
+  color: #f3aa4e;
+  background-color: #000000;
+  height: 100vh;
+  font-size: 32px;
+}
+
+.btn {
+  background-color: #f3aa4e;
+  color: white;
+  padding: 4px;
+  margin: 4px;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn-option {
+  display: flex;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  background-color: #323f4b;
+  height: 100vh;
+  width: 60vw;
+  color: #ffffff;
+}
+
+list {
+  list-style: none;
+}
+
+.left-main {
+  margin-top: 48px;
+}
+
+.head {
+  margin-top: 128px;
+  text-align: center;
+}
+
+.mar {
+  margin: 16px;
+}
+
+.inp {
+  height: 48px;
+  width: 248px;
+}

@@ -1,0 +1,25 @@
+list {
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #475569;
+  color: white;
+  margin-left: 8px;
+  border-radius: 5px;
+  width: 54vw;
+}
+
+.para {
+  background-color: #f3aa4e;
+  border-radius: 15px;
+  text-align: center;
+  height: 24px;
+  margin-right: 8px;
+  color: #000000;
+  min-width: 48px;
+  max-width: 78px;
+}
